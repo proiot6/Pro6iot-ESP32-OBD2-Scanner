@@ -33,35 +33,19 @@ GC9A01 Display
 
 ESP32
 
-VCC
+VCC 3.3V
 
-3.3V
+GND GND
 
-GND
+SCK D18
 
-GND
+MOSI D23 
 
-SCK
+CS D5 
 
-SPI Clock GPIO
+DC D4
 
-MOSI
-
-SPI MOSI GPIO
-
-MISO
-
-SPI MISO GPIO (if required)
-
-CS
-
-Chip Select GPIO
-
-DC
-
-Data/Command GPIO
-
-RST
+RST D2 
 
 Reset GPIO
 
