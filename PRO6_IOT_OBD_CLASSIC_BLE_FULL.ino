@@ -13,7 +13,7 @@
 #include <BLEClient.h>
 
 // =====================================================
-// PRO6-IOT ELM327 LIVE DASHBOARD - IAT
+// PRO6-IOT LIVE DASHBOARD - IAT
 // ESP32 DevKit V1 + GC9A01A 240x240
 // BLUETOOTH CLASSIC SPP (ELM327) + BLE CENTRAL (SWIFT PARKING)
 // =====================================================
