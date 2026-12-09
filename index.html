@@ -3,159 +3,219 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b12">
+
 <title>PRO6 Projects | PROIOTLAB</title>
 
 <style>
 * {
-box-sizing: border-box;
 margin: 0;
 padding: 0;
+box-sizing: border-box;
 }
 
 body {
-font-family: Arial, sans-serif;
+font-family: Arial, Helvetica, sans-serif;
 background: #080b12;
 color: #ffffff;
 min-height: 100vh;
-display: flex;
-align-items: center;
-justify-content: center;
-padding: 20px;
 }
 
-.container {
+header {
 width: 100%;
-max-width: 650px;
-background: #111827;
-border: 1px solid #263449;
-border-radius: 18px;
-padding: 35px 25px;
-text-align: center;
-box-shadow: 0 15px 45px rgba(0,0,0,0.4);
+padding: 22px 7%;
+display: flex;
+justify-content: space-between;
+align-items: center;
+border-bottom: 1px solid #202b3c;
 }
 
 .logo {
-font-size: 38px;
+font-size: 28px;
 font-weight: 900;
 letter-spacing: 3px;
 color: #38bdf8;
-margin-bottom: 8px;
 }
 
-.subtitle {
-color: #9ca3af;
+.channel {
+color: #aab6c7;
 font-size: 13px;
-letter-spacing: 2px;
-margin-bottom: 30px;
+letter-spacing: 1px;
+}
+
+main {
+max-width: 850px;
+margin: 65px auto;
+padding: 20px;
+}
+
+.project-card {
+background: #111827;
+border: 1px solid #29364a;
+border-radius: 18px;
+padding: 38px 30px;
+text-align: center;
+box-shadow: 0 15px 45px rgba(0,0,0,.35);
+}
+
+.project-label {
+color: #38bdf8;
+font-size: 12px;
+font-weight: bold;
+letter-spacing: 3px;
+margin-bottom: 18px;
 }
 
 h1 {
-font-size: 25px;
-margin-bottom: 12px;
+font-size: 30px;
+margin-bottom: 16px;
 }
 
 .description {
-color: #b8c3d1;
-line-height: 1.6;
-margin-bottom: 25px;
+color: #aebbd0;
+font-size: 15px;
+line-height: 1.8;
+max-width: 600px;
+margin: 0 auto 30px;
 }
 
-.details {
-background: #0b1220;
+.project-info {
+background: #080f1c;
+border: 1px solid #263449;
 border-radius: 12px;
-padding: 18px;
+padding: 20px;
 text-align: left;
-margin-bottom: 25px;
+margin-bottom: 28px;
 }
 
-.details p {
-padding: 8px 0;
+.project-info p {
+padding: 11px 5px;
+border-bottom: 1px solid #263449;
 color: #d1d5db;
 font-size: 14px;
-border-bottom: 1px solid #263449;
 }
 
-.details p:last-child {
+.project-info p:last-child {
 border-bottom: none;
 }
 
-.details strong {
+.project-info strong {
 color: #38bdf8;
 }
 
-.download {
+.download-button {
 display: block;
 width: 100%;
+padding: 19px 15px;
 background: #16a34a;
 color: white;
 text-decoration: none;
-padding: 17px 15px;
-border-radius: 10px;
-font-weight: bold;
 font-size: 16px;
-letter-spacing: 1px;
-transition: background 0.2s;
+font-weight: bold;
+letter-spacing: 1.5px;
+border-radius: 10px;
+transition: .2s;
 }
 
-.download:hover {
+.download-button:hover {
 background: #15803d;
+transform: translateY(-2px);
 }
 
 .note {
-color: #9ca3af;
+color: #8794a8;
 font-size: 12px;
 margin-top: 16px;
 }
 
 footer {
+text-align: center;
 color: #64748b;
 font-size: 12px;
-margin-top: 28px;
+padding: 25px;
+}
+
+@media (max-width: 600px) {
+header {
+padding: 18px;
+}
+
+main {
+margin: 35px auto;
+}
+
+.project-card {
+padding: 28px 18px;
+}
+
+h1 {
+font-size: 24px;
+}
 }
 </style>
 </head>
 
 <body>
-<main class="container">
 
+<header>
 <div class="logo">PRO6</div>
-<div class="subtitle">PROIOTLAB PROJECTS</div>
+<div class="channel">PROIOTLAB</div>
+</header>
+
+<main>
+
+<section class="project-card">
+
+<div class="project-label">OFFICIAL PROJECT FIRMWARE</div>
 
 <h1>ESP32 OBD2 LIVE DASHBOARD</h1>
 
 <p class="description">
-Welcome to the PRO6 project firmware page.
-Get the project firmware and source code directly
-from our official GitHub repository.
+Welcome to PRO6 Projects.
+Download the firmware and access the source code
+for the ESP32 OBD2 Scanner project directly
+from the official PRO6 GitHub repository.
 </p>
 
-<section class="details">
-<p><strong>Project:</strong> ESP32 OBD2 Scanner</p>
-<p><strong>Controller:</strong> ESP32</p>
-<p><strong>Display:</strong> Round TFT Display</p>
-<p><strong>Firmware:</strong> Arduino INO</p>
-<p><strong>Source:</strong> PRO6 GitHub Repository</p>
-</section>
+<div class="project-info">
+
+<p><strong>PROJECT:</strong> ESP32 OBD2 Scanner</p>
+
+<p><strong>CONTROLLER:</strong> ESP32</p>
+
+<p><strong>DISPLAY:</strong> Round TFT Display</p>
+
+<p><strong>FIRMWARE:</strong> Arduino INO</p>
+
+<p><strong>DEVELOPER:</strong> PRO6 / PROIOTLAB</p>
+
+</div>
 
 <a
-class="download"
+class="download-button"
 href="https://github.com/proiot6/Pro6iot-ESP32-OBD2-Scanner"
 target="_blank"
 rel="noopener noreferrer">
+
 FIRMWARE DOWNLOAD
+
 </a>
 
 <p class="note">
-Click above to open the official GitHub repository.
+Opens the official GitHub project repository.
 </p>
 
-<footer>
-© 2026 PRO6 | PROIOTLAB
-</footer>
+</section>
 
 </main>
+
+<footer>
+© 2026 PRO6 PROJECTS | PROIOTLAB
+</footer>
+
 </body>
 </html>
+
 
 
 
